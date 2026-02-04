@@ -5,6 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>@yield('title', 'E-Learning Sekolah')</title>
+    @if (class_exists(\Livewire\Livewire::class))
+        @livewireStyles
+    @endif
 </head>
 
 <body>
@@ -23,6 +26,10 @@
     <footer>
         <small>© {{ date('Y') }} E-Learning</small>
     </footer>
+
+    @if (class_exists(\Livewire\Livewire::class))
+        @livewireScripts
+    @endif
 </body>
 
 </html>

@@ -6,7 +6,7 @@ use Filament\Pages\Page;
 
 class RolePermissionManager extends Page
 {
-    protected static ?string $view = 'filament.pages.role-permission-manager';
+    protected static string $view = 'filament.pages.role-permission-manager';
 
     protected static ?string $navigationIcon = 'heroicon-o-shield-check';
     protected static ?string $navigationGroup = 'Setting';

@@ -24,6 +24,11 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/siswa/tugas/{tugas}', [\App\Http\Controllers\Student\TugasController::class, 'show'])->name('siswa.tugas.show');
     Route::post('/siswa/tugas/{tugas}/submit', [\App\Http\Controllers\Student\TugasController::class, 'submit'])->name('siswa.tugas.submit');
 
+    // ujian (CBT) - student
+    Route::get('/siswa/ujian', [\App\Http\Controllers\Student\UjianController::class, 'index'])->name('siswa.ujian.index');
+    Route::get('/siswa/ujian/{ujian}/take', [\App\Http\Controllers\Student\UjianController::class, 'take'])->name('siswa.ujian.take');
+    Route::post('/siswa/ujian/{ujian}/submit', [\App\Http\Controllers\Student\UjianController::class, 'submit'])->name('siswa.ujian.submit');
+
     // guru grading endpoint (simple API for tests / quick grading)
     Route::post('/guru/tugas/submission/{submission}/grade', [\App\Http\Controllers\Guru\TugasGradingController::class, 'grade'])->name('guru.tugas.grade');
 

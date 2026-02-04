@@ -24,18 +24,7 @@
                         @endif
                     </div>
                 @else
-                    <form action="{{ route('siswa.tugas.submit', $tugas) }}" method="post" enctype="multipart/form-data">
-                        @csrf
-                        <div class="mb-3">
-                            <label class="form-label">Jawaban (teks)</label>
-                            <textarea name="jawaban_teks" class="form-control" rows="5"></textarea>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label">Upload file (opsional)</label>
-                            <input type="file" name="file" class="form-control" />
-                        </div>
-                        <button class="btn btn-primary">Kumpulkan Tugas</button>
-                    </form>
+                    @livewire('tugas-submit', ['tugas' => $tugas])
                 @endif
             </div>
         </div>
